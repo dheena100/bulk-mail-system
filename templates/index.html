@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Bulk Mail System</title>
+
+    <!-- Bootstrap -->
+    <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<!-- Animated Background -->
+
+<div class="background">
+
+    <div class="blob blob1"></div>
+
+    <div class="blob blob2"></div>
+
+    <div class="blob blob3"></div>
+
+</div>
+
+<!-- Main Container -->
+
+<div class="container-fluid">
+
+    <div class="row">
+
+        <!-- Sidebar -->
+
+        <div class="col-lg-2 sidebar">
+
+            <h2 class="logo">
+                <i class="fa-solid fa-paper-plane"></i>
+                SmartMail
+            </h2>
+
+            <ul>
+
+                <li>
+                    <i class="fa-solid fa-gauge"></i>
+                    Dashboard
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-envelope"></i>
+                    Send Mail
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-chart-line"></i>
+                    Analytics
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-gear"></i>
+                    Settings
+                </li>
+
+            </ul>
+
+        </div>
+
+        <!-- Main Dashboard -->
+
+        <div class="col-lg-10 main-content">
+
+            <div class="glass-card">
+
+                <h1 class="title">
+                    Smart Bulk Mail Dashboard
+                </h1>
+
+                <p class="subtitle">
+                    Premium AI-Powered College Mail System
+                </p>
+
+                <!-- Statistics -->
+
+                <div class="stats">
+
+                    <div class="stat-box">
+
+                        <h3>1200+</h3>
+
+                        <p>Mails Sent</p>
+
+                    </div>
+
+                    <div class="stat-box">
+
+                        <h3>98%</h3>
+
+                        <p>Success Rate</p>
+
+                    </div>
+
+                    <div class="stat-box">
+
+                        <h3>24/7</h3>
+
+                        <p>Automation</p>
+
+                    </div>
+
+                </div>
+
+                <!-- Form -->
+
+                <form
+                action="/send_mail"
+                method="POST"
+                enctype="multipart/form-data">
+
+                    <div class="mb-3">
+
+                        <label>Subject</label>
+
+                        <input
+                        type="text"
+                        name="subject"
+                        class="form-control custom-input"
+                        placeholder="Enter Subject"
+                        required>
+
+                    </div>
+
+                    <div class="mb-3">
+
+                        <label>Message</label>
+
+                        <textarea
+                        name="message"
+                        rows="5"
+                        class="form-control custom-input"
+                        placeholder="Write your message..."
+                        required></textarea>
+
+                    </div>
+
+                    <div class="row">
+
+                        <div class="col-md-6 mb-3">
+
+                            <label>Department</label>
+
+                            <select
+                            name="department"
+                            class="form-select custom-input">
+
+                                <option value="ALL">
+                                    All Departments
+                                </option>
+
+                                <option value="CSE">
+                                    CSE
+                                </option>
+
+                                <option value="IT">
+                                    IT
+                                </option>
+
+                                <option value="ECE">
+                                    ECE
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+
+                            <label>Upload CSV</label>
+
+                            <input
+                            type="file"
+                            name="csv_file"
+                            class="form-control custom-input"
+                            required>
+
+                        </div>
+
+                    </div>
+
+                    <div class="mb-4">
+
+                        <label>Attachment</label>
+
+                        <input
+                        type="file"
+                        name="attachment"
+                        class="form-control custom-input">
+
+                    </div>
+
+                    <!-- Animated Button -->
+
+                    <button
+                    type="submit"
+                    class="send-btn">
+
+                        <i class="fa-solid fa-paper-plane"></i>
+
+                        Send Bulk Mail
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,6 @@
+__pycache__/
+.env
+uploads/
+*.pyc
+mail_logs.txt
+bulk_mail_report.csv
